@@ -1,0 +1,6 @@
+metric,baseline_fixed_30s,gatipulse_adaptive,delta,pct_improvement
+Average Waiting Time (s/veh),89.9,34.24,-55.66,+61.91%
+Average Queue Length (vehicles),38.11,14.51,-23.6,+61.93%
+Total Throughput (vehicles cleared),1468.0,1475.0,7.0,+0.48%
+Peak Queue Length (vehicles),108.0,36.0,-72.0,+66.67%
+Residual Vehicles Still in Network at End,58.0,51.0,-7.0,+12.07%

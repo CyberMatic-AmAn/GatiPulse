@@ -1,0 +1,1 @@
+"""GatiPulse FastAPI backend package."""

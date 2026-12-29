@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --gp-bg: #f3f6fa;
+  --gp-surface: rgba(255, 255, 255, 0.9);
+  --gp-border: #dce3ee;
+  --gp-ink: #0f172a;
+  --gp-muted: #475569;
+  --gp-accent: #1d4ed8;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--gp-bg);
+    color: var(--gp-ink);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: rgba(29, 78, 216, 0.16);
+    color: #0f172a;
+  }
+}
+
+.gp-card {
+  background-color: var(--gp-surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--gp-border);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.1);
+}
+
+.gp-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom clean Leaflet container styling */
+.leaflet-container {
+  font-family: inherit;
+  background-color: #e9eef5;
+}
